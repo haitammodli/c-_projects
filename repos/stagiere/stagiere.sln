@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35327.3
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "stagiere", "stagiere\stagiere.csproj", "{523ADA0F-CC80-4B5F-AA7F-03D167E04362}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{523ADA0F-CC80-4B5F-AA7F-03D167E04362}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{523ADA0F-CC80-4B5F-AA7F-03D167E04362}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{523ADA0F-CC80-4B5F-AA7F-03D167E04362}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{523ADA0F-CC80-4B5F-AA7F-03D167E04362}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {5884B26F-3BD0-4C80-8F81-590F657F42D3}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HM\\source\\repos\\TEST\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4C8A9ACE-5C3A-41A9-925B-277A29535317}|TEST\\TEST.csproj|c:\\users\\hm\\source\\repos\\test\\test\\views\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4C8A9ACE-5C3A-41A9-925B-277A29535317}|TEST\\TEST.csproj|solutionrelative:test\\views\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\HM\\source\\repos\\TEST\\TEST\\Views\\Index.cshtml",
+              "RelativeDocumentMoniker": "TEST\\Views\\Index.cshtml",
+              "ToolTip": "C:\\Users\\HM\\source\\repos\\TEST\\TEST\\Views\\Index.cshtml",
+              "RelativeToolTip": "TEST\\Views\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-10-29T13:59:03.902Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

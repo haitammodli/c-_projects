@@ -1,0 +1,3 @@
+﻿  test.cpp
+C:\Users\HM\source\repos\benbella\benbella\test.cpp(521,9): warning C4101: 'nombre_patients': unreferenced local variable
+  benbella.vcxproj -> C:\Users\HM\source\repos\benbella\x64\Debug\benbella.exe

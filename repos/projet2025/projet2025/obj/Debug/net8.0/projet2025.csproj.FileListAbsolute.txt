@@ -1,0 +1,9 @@
+C:\Users\HM\source\repos\projet2025\projet2025\obj\Debug\net8.0\projet2025.csproj.AssemblyReference.cache
+C:\Users\HM\source\repos\projet2025\projet2025\obj\Debug\net8.0\projet2025.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HM\source\repos\projet2025\projet2025\obj\Debug\net8.0\projet2025.AssemblyInfoInputs.cache
+C:\Users\HM\source\repos\projet2025\projet2025\obj\Debug\net8.0\projet2025.AssemblyInfo.cs
+C:\Users\HM\source\repos\projet2025\projet2025\obj\Debug\net8.0\projet2025.csproj.CoreCompileInputs.cache
+C:\Users\HM\source\repos\projet2025\projet2025\obj\Debug\net8.0\projet2025.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\HM\source\repos\projet2025\projet2025\obj\Debug\net8.0\projet2025.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\HM\source\repos\projet2025\projet2025\obj\Debug\net8.0\projet2025.RazorAssemblyInfo.cache
+C:\Users\HM\source\repos\projet2025\projet2025\obj\Debug\net8.0\projet2025.RazorAssemblyInfo.cs

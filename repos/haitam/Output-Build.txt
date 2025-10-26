@@ -1,0 +1,6 @@
+﻿Build started...
+1>------ Build started: Project: tp2ex1, Configuration: Debug x64 ------
+1>tp2ex1.cpp
+1>tp2ex1.vcxproj -> C:\Users\HM\source\repos\tp2ex1\x64\Debug\tp2ex1.exe
+========== Build: 1 succeeded, 0 failed, 0 up-to-date, 0 skipped ==========
+========== Build started at 3:28 PM and took 01.027 seconds ==========

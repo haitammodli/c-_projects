@@ -1,0 +1,6 @@
+﻿  class.cpp
+C:\Users\HM\source\repos\C++ projet1\C++ projet1\class.cpp(187,8): warning C4244: 'initializing': conversion from 'time_t' to 'int', possible loss of data
+C:\Users\HM\source\repos\C++ projet1\C++ projet1\class.cpp(193,8): warning C4244: 'initializing': conversion from 'time_t' to 'int', possible loss of data
+C:\Users\HM\source\repos\C++ projet1\C++ projet1\class.cpp(199,8): warning C4244: 'initializing': conversion from 'time_t' to 'int', possible loss of data
+C:\Users\HM\source\repos\C++ projet1\C++ projet1\class.cpp(224,8): warning C4244: 'initializing': conversion from 'time_t' to 'int', possible loss of data
+  C++ projet1.vcxproj -> C:\Users\HM\source\repos\C++ projet1\x64\Debug\C++ projet1.exe

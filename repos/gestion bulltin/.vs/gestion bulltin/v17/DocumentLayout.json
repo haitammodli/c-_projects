@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HM\\source\\repos\\gestion bulltin\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{68E2FDD3-1660-4CD5-978B-307ABF206DDE}|gestion bulltin\\gestion bulltin.vcxproj|C:\\Users\\HM\\source\\repos\\gestion bulltin\\gestion bulltin\\gestion.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{68E2FDD3-1660-4CD5-978B-307ABF206DDE}|gestion bulltin\\gestion bulltin.vcxproj|solutionrelative:gestion bulltin\\gestion.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "gestion.cpp",
+              "DocumentMoniker": "C:\\Users\\HM\\source\\repos\\gestion bulltin\\gestion bulltin\\gestion.cpp",
+              "RelativeDocumentMoniker": "gestion bulltin\\gestion.cpp",
+              "ToolTip": "C:\\Users\\HM\\source\\repos\\gestion bulltin\\gestion bulltin\\gestion.cpp",
+              "RelativeToolTip": "gestion bulltin\\gestion.cpp",
+              "ViewState": "AQIAAJIAAAAAAAAAAAAAAGwBAAATAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-05-04T19:36:37.914Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

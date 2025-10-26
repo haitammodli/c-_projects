@@ -1,0 +1,53 @@
+﻿  ggggg.cpp
+C:\Users\HM\source\repos\test jdid\test jdid\ggggg.cpp(48,9): error C3646: 'C': unknown override specifier
+C:\Users\HM\source\repos\test jdid\test jdid\ggggg.cpp(48,10): error C4430: missing type specifier - int assumed. Note: C++ does not support default-int
+C:\Users\HM\source\repos\test jdid\test jdid\ggggg.cpp(49,9): error C2065: 'note': undeclared identifier
+C:\Users\HM\source\repos\test jdid\test jdid\ggggg.cpp(49,2): error C2923: 'std::vector': 'note' is not a valid template type argument for parameter '_Ty'
+  C:\Users\HM\source\repos\test jdid\test jdid\ggggg.cpp(49,9):
+  see declaration of 'note'
+  
+C:\Users\HM\source\repos\test jdid\test jdid\ggggg.cpp(49,2): error C2976: 'std::vector': too few template arguments
+  C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.39.33519\include\vector(436,7):
+  see declaration of 'std::vector'
+  
+C:\Users\HM\source\repos\test jdid\test jdid\ggggg.cpp(53,81): error C2065: 'note': undeclared identifier
+C:\Users\HM\source\repos\test jdid\test jdid\ggggg.cpp(53,74): error C2923: 'std::vector': 'note' is not a valid template type argument for parameter '_Ty'
+  C:\Users\HM\source\repos\test jdid\test jdid\ggggg.cpp(53,81):
+  see declaration of 'note'
+  
+C:\Users\HM\source\repos\test jdid\test jdid\ggggg.cpp(53,74): error C2976: 'std::vector': too few template arguments
+  C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.39.33519\include\vector(436,7):
+  see declaration of 'std::vector'
+  
+C:\Users\HM\source\repos\test jdid\test jdid\ggggg.cpp(61,9): error C2065: 'note': undeclared identifier
+C:\Users\HM\source\repos\test jdid\test jdid\ggggg.cpp(61,2): error C2923: 'std::vector': 'note' is not a valid template type argument for parameter '_Ty'
+  C:\Users\HM\source\repos\test jdid\test jdid\ggggg.cpp(61,9):
+  see declaration of 'note'
+  
+C:\Users\HM\source\repos\test jdid\test jdid\ggggg.cpp(61,2): error C2976: 'std::vector': too few template arguments
+  C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.39.33519\include\vector(436,7):
+  see declaration of 'std::vector'
+  
+C:\Users\HM\source\repos\test jdid\test jdid\ggggg.cpp(67,19): error C2061: syntax error: identifier 'note'
+C:\Users\HM\source\repos\test jdid\test jdid\ggggg.cpp(52,62): error C2614: 'Etudiant': illegal member initialization: 'C' is not a base or member
+C:\Users\HM\source\repos\test jdid\test jdid\ggggg.cpp(69,19): error C2065: 'nouvelleNote': undeclared identifier
+C:\Users\HM\source\repos\test jdid\test jdid\ggggg.cpp(267,20): error C2665: 'Etudiant::Etudiant': no overloaded function could convert all the argument types
+  C:\Users\HM\source\repos\test jdid\test jdid\ggggg.cpp(53,2):
+  could be 'Etudiant::Etudiant(std::string,std::string,std::string,std::string,int,int,int,std::vector)'
+  	C:\Users\HM\source\repos\test jdid\test jdid\ggggg.cpp(267,20):
+  	'Etudiant::Etudiant(std::string,std::string,std::string,std::string,int,int,int,std::vector)': cannot convert argument 8 from 'std::vector<note,std::allocator<note>>' to 'std::vector'
+  		C:\Users\HM\source\repos\test jdid\test jdid\ggggg.cpp(267,58):
+  		No user-defined-conversion operator available that can perform this conversion, or the operator cannot be called
+  C:\Users\HM\source\repos\test jdid\test jdid\ggggg.cpp(267,20):
+  while trying to match the argument list '(std::string, std::string, std::string, std::string, int, int, int, std::vector<note,std::allocator<note>>)'
+  
+C:\Users\HM\source\repos\test jdid\test jdid\ggggg.cpp(301,10): error C2660: 'Etudiant::ajouterNote': function does not take 1 arguments
+  C:\Users\HM\source\repos\test jdid\test jdid\ggggg.cpp(67,7):
+  see declaration of 'Etudiant::ajouterNote'
+  C:\Users\HM\source\repos\test jdid\test jdid\ggggg.cpp(301,10):
+  while trying to match the argument list '(note)'
+  
+C:\Users\HM\source\repos\test jdid\test jdid\ggggg.cpp(320,22): error C2440: 'initializing': cannot convert from 'std::vector' to 'std::vector<note,std::allocator<note>>'
+  C:\Users\HM\source\repos\test jdid\test jdid\ggggg.cpp(320,22):
+  No user-defined-conversion operator available that can perform this conversion, or the operator cannot be called
+  

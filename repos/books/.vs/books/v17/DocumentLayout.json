@@ -1,0 +1,702 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HM\\source\\repos\\books\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E4C0D01F-BC08-4CF0-92CE-07FAE6F4207B}|books\\books.csproj|c:\\users\\hm\\source\\repos\\books\\books\\repositories\\implementation\\authorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4C0D01F-BC08-4CF0-92CE-07FAE6F4207B}|books\\books.csproj|solutionrelative:books\\repositories\\implementation\\authorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4C0D01F-BC08-4CF0-92CE-07FAE6F4207B}|books\\books.csproj|c:\\users\\hm\\source\\repos\\books\\books\\views\\shared\\_layout.cshtml.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{E4C0D01F-BC08-4CF0-92CE-07FAE6F4207B}|books\\books.csproj|solutionrelative:books\\views\\shared\\_layout.cshtml.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4C0D01F-BC08-4CF0-92CE-07FAE6F4207B}|books\\books.csproj|c:\\users\\hm\\source\\repos\\books\\books\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E4C0D01F-BC08-4CF0-92CE-07FAE6F4207B}|books\\books.csproj|solutionrelative:books\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4C0D01F-BC08-4CF0-92CE-07FAE6F4207B}|books\\books.csproj|c:\\users\\hm\\source\\repos\\books\\books\\books.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{E4C0D01F-BC08-4CF0-92CE-07FAE6F4207B}|books\\books.csproj|solutionrelative:books\\books.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4C0D01F-BC08-4CF0-92CE-07FAE6F4207B}|books\\books.csproj|c:\\users\\hm\\source\\repos\\books\\books\\controllers\\authorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4C0D01F-BC08-4CF0-92CE-07FAE6F4207B}|books\\books.csproj|solutionrelative:books\\controllers\\authorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4C0D01F-BC08-4CF0-92CE-07FAE6F4207B}|books\\books.csproj|c:\\users\\hm\\source\\repos\\books\\books\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E4C0D01F-BC08-4CF0-92CE-07FAE6F4207B}|books\\books.csproj|solutionrelative:books\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4C0D01F-BC08-4CF0-92CE-07FAE6F4207B}|books\\books.csproj|c:\\users\\hm\\source\\repos\\books\\books\\views\\book\\getall.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E4C0D01F-BC08-4CF0-92CE-07FAE6F4207B}|books\\books.csproj|solutionrelative:books\\views\\book\\getall.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4C0D01F-BC08-4CF0-92CE-07FAE6F4207B}|books\\books.csproj|c:\\users\\hm\\source\\repos\\books\\books\\views\\author\\add.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E4C0D01F-BC08-4CF0-92CE-07FAE6F4207B}|books\\books.csproj|solutionrelative:books\\views\\author\\add.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4C0D01F-BC08-4CF0-92CE-07FAE6F4207B}|books\\books.csproj|c:\\users\\hm\\source\\repos\\books\\books\\models\\domain\\author.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4C0D01F-BC08-4CF0-92CE-07FAE6F4207B}|books\\books.csproj|solutionrelative:books\\models\\domain\\author.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4C0D01F-BC08-4CF0-92CE-07FAE6F4207B}|books\\books.csproj|c:\\users\\hm\\source\\repos\\books\\books\\controllers\\publishercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4C0D01F-BC08-4CF0-92CE-07FAE6F4207B}|books\\books.csproj|solutionrelative:books\\controllers\\publishercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4C0D01F-BC08-4CF0-92CE-07FAE6F4207B}|books\\books.csproj|c:\\users\\hm\\source\\repos\\books\\books\\controllers\\genrecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4C0D01F-BC08-4CF0-92CE-07FAE6F4207B}|books\\books.csproj|solutionrelative:books\\controllers\\genrecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4C0D01F-BC08-4CF0-92CE-07FAE6F4207B}|books\\books.csproj|c:\\users\\hm\\source\\repos\\books\\books\\controllers\\bookcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4C0D01F-BC08-4CF0-92CE-07FAE6F4207B}|books\\books.csproj|solutionrelative:books\\controllers\\bookcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4C0D01F-BC08-4CF0-92CE-07FAE6F4207B}|books\\books.csproj|c:\\users\\hm\\source\\repos\\books\\books\\models\\domain\\publisher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4C0D01F-BC08-4CF0-92CE-07FAE6F4207B}|books\\books.csproj|solutionrelative:books\\models\\domain\\publisher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4C0D01F-BC08-4CF0-92CE-07FAE6F4207B}|books\\books.csproj|c:\\users\\hm\\source\\repos\\books\\books\\models\\domain\\databasecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4C0D01F-BC08-4CF0-92CE-07FAE6F4207B}|books\\books.csproj|solutionrelative:books\\models\\domain\\databasecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4C0D01F-BC08-4CF0-92CE-07FAE6F4207B}|books\\books.csproj|c:\\users\\hm\\source\\repos\\books\\books\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E4C0D01F-BC08-4CF0-92CE-07FAE6F4207B}|books\\books.csproj|solutionrelative:books\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4C0D01F-BC08-4CF0-92CE-07FAE6F4207B}|books\\books.csproj|c:\\users\\hm\\source\\repos\\books\\books\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4C0D01F-BC08-4CF0-92CE-07FAE6F4207B}|books\\books.csproj|solutionrelative:books\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4C0D01F-BC08-4CF0-92CE-07FAE6F4207B}|books\\books.csproj|c:\\users\\hm\\source\\repos\\books\\books\\migrations\\20250105125025_creationdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4C0D01F-BC08-4CF0-92CE-07FAE6F4207B}|books\\books.csproj|solutionrelative:books\\migrations\\20250105125025_creationdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4C0D01F-BC08-4CF0-92CE-07FAE6F4207B}|books\\books.csproj|c:\\users\\hm\\source\\repos\\books\\books\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E4C0D01F-BC08-4CF0-92CE-07FAE6F4207B}|books\\books.csproj|solutionrelative:books\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4C0D01F-BC08-4CF0-92CE-07FAE6F4207B}|books\\books.csproj|c:\\users\\hm\\source\\repos\\books\\books\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E4C0D01F-BC08-4CF0-92CE-07FAE6F4207B}|books\\books.csproj|solutionrelative:books\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4C0D01F-BC08-4CF0-92CE-07FAE6F4207B}|books\\books.csproj|c:\\users\\hm\\source\\repos\\books\\books\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E4C0D01F-BC08-4CF0-92CE-07FAE6F4207B}|books\\books.csproj|solutionrelative:books\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4C0D01F-BC08-4CF0-92CE-07FAE6F4207B}|books\\books.csproj|c:\\users\\hm\\source\\repos\\books\\books\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E4C0D01F-BC08-4CF0-92CE-07FAE6F4207B}|books\\books.csproj|solutionrelative:books\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4C0D01F-BC08-4CF0-92CE-07FAE6F4207B}|books\\books.csproj|c:\\users\\hm\\source\\repos\\books\\books\\repositories\\implementation\\publisherservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4C0D01F-BC08-4CF0-92CE-07FAE6F4207B}|books\\books.csproj|solutionrelative:books\\repositories\\implementation\\publisherservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4C0D01F-BC08-4CF0-92CE-07FAE6F4207B}|books\\books.csproj|c:\\users\\hm\\source\\repos\\books\\books\\repositories\\implementation\\genreservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4C0D01F-BC08-4CF0-92CE-07FAE6F4207B}|books\\books.csproj|solutionrelative:books\\repositories\\implementation\\genreservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4C0D01F-BC08-4CF0-92CE-07FAE6F4207B}|books\\books.csproj|c:\\users\\hm\\source\\repos\\books\\books\\repositories\\implementation\\bookservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4C0D01F-BC08-4CF0-92CE-07FAE6F4207B}|books\\books.csproj|solutionrelative:books\\repositories\\implementation\\bookservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4C0D01F-BC08-4CF0-92CE-07FAE6F4207B}|books\\books.csproj|c:\\users\\hm\\source\\repos\\books\\books\\repositories\\abstract\\ipublisherservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4C0D01F-BC08-4CF0-92CE-07FAE6F4207B}|books\\books.csproj|solutionrelative:books\\repositories\\abstract\\ipublisherservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4C0D01F-BC08-4CF0-92CE-07FAE6F4207B}|books\\books.csproj|c:\\users\\hm\\source\\repos\\books\\books\\repositories\\abstract\\igenreservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4C0D01F-BC08-4CF0-92CE-07FAE6F4207B}|books\\books.csproj|solutionrelative:books\\repositories\\abstract\\igenreservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4C0D01F-BC08-4CF0-92CE-07FAE6F4207B}|books\\books.csproj|c:\\users\\hm\\source\\repos\\books\\books\\repositories\\abstract\\ibookservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4C0D01F-BC08-4CF0-92CE-07FAE6F4207B}|books\\books.csproj|solutionrelative:books\\repositories\\abstract\\ibookservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4C0D01F-BC08-4CF0-92CE-07FAE6F4207B}|books\\books.csproj|c:\\users\\hm\\source\\repos\\books\\books\\repositories\\abstract\\iauthorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4C0D01F-BC08-4CF0-92CE-07FAE6F4207B}|books\\books.csproj|solutionrelative:books\\repositories\\abstract\\iauthorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4C0D01F-BC08-4CF0-92CE-07FAE6F4207B}|books\\books.csproj|c:\\users\\hm\\source\\repos\\books\\books\\views\\publisher\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E4C0D01F-BC08-4CF0-92CE-07FAE6F4207B}|books\\books.csproj|solutionrelative:books\\views\\publisher\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4C0D01F-BC08-4CF0-92CE-07FAE6F4207B}|books\\books.csproj|c:\\users\\hm\\source\\repos\\books\\books\\views\\publisher\\getall.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E4C0D01F-BC08-4CF0-92CE-07FAE6F4207B}|books\\books.csproj|solutionrelative:books\\views\\publisher\\getall.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4C0D01F-BC08-4CF0-92CE-07FAE6F4207B}|books\\books.csproj|c:\\users\\hm\\source\\repos\\books\\books\\views\\publisher\\add.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E4C0D01F-BC08-4CF0-92CE-07FAE6F4207B}|books\\books.csproj|solutionrelative:books\\views\\publisher\\add.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4C0D01F-BC08-4CF0-92CE-07FAE6F4207B}|books\\books.csproj|c:\\users\\hm\\source\\repos\\books\\books\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E4C0D01F-BC08-4CF0-92CE-07FAE6F4207B}|books\\books.csproj|solutionrelative:books\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4C0D01F-BC08-4CF0-92CE-07FAE6F4207B}|books\\books.csproj|c:\\users\\hm\\source\\repos\\books\\books\\views\\genre\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E4C0D01F-BC08-4CF0-92CE-07FAE6F4207B}|books\\books.csproj|solutionrelative:books\\views\\genre\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4C0D01F-BC08-4CF0-92CE-07FAE6F4207B}|books\\books.csproj|c:\\users\\hm\\source\\repos\\books\\books\\views\\genre\\getall.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E4C0D01F-BC08-4CF0-92CE-07FAE6F4207B}|books\\books.csproj|solutionrelative:books\\views\\genre\\getall.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4C0D01F-BC08-4CF0-92CE-07FAE6F4207B}|books\\books.csproj|c:\\users\\hm\\source\\repos\\books\\books\\views\\genre\\add.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E4C0D01F-BC08-4CF0-92CE-07FAE6F4207B}|books\\books.csproj|solutionrelative:books\\views\\genre\\add.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4C0D01F-BC08-4CF0-92CE-07FAE6F4207B}|books\\books.csproj|c:\\users\\hm\\source\\repos\\books\\books\\views\\book\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E4C0D01F-BC08-4CF0-92CE-07FAE6F4207B}|books\\books.csproj|solutionrelative:books\\views\\book\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4C0D01F-BC08-4CF0-92CE-07FAE6F4207B}|books\\books.csproj|c:\\users\\hm\\source\\repos\\books\\books\\views\\author\\getall.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E4C0D01F-BC08-4CF0-92CE-07FAE6F4207B}|books\\books.csproj|solutionrelative:books\\views\\author\\getall.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4C0D01F-BC08-4CF0-92CE-07FAE6F4207B}|books\\books.csproj|c:\\users\\hm\\source\\repos\\books\\books\\views\\book\\add.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E4C0D01F-BC08-4CF0-92CE-07FAE6F4207B}|books\\books.csproj|solutionrelative:books\\views\\book\\add.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4C0D01F-BC08-4CF0-92CE-07FAE6F4207B}|books\\books.csproj|c:\\users\\hm\\source\\repos\\books\\books\\views\\author\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E4C0D01F-BC08-4CF0-92CE-07FAE6F4207B}|books\\books.csproj|solutionrelative:books\\views\\author\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4C0D01F-BC08-4CF0-92CE-07FAE6F4207B}|books\\books.csproj|c:\\users\\hm\\source\\repos\\books\\books\\models\\domain\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4C0D01F-BC08-4CF0-92CE-07FAE6F4207B}|books\\books.csproj|solutionrelative:books\\models\\domain\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4C0D01F-BC08-4CF0-92CE-07FAE6F4207B}|books\\books.csproj|c:\\users\\hm\\source\\repos\\books\\books\\models\\domain\\genre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4C0D01F-BC08-4CF0-92CE-07FAE6F4207B}|books\\books.csproj|solutionrelative:books\\models\\domain\\genre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4C0D01F-BC08-4CF0-92CE-07FAE6F4207B}|books\\books.csproj|c:\\users\\hm\\source\\repos\\books\\books\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4C0D01F-BC08-4CF0-92CE-07FAE6F4207B}|books\\books.csproj|solutionrelative:books\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AuthorController.cs",
+              "DocumentMoniker": "C:\\Users\\HM\\source\\repos\\books\\books\\Controllers\\AuthorController.cs",
+              "RelativeDocumentMoniker": "books\\Controllers\\AuthorController.cs",
+              "ToolTip": "C:\\Users\\HM\\source\\repos\\books\\books\\Controllers\\AuthorController.cs",
+              "RelativeToolTip": "books\\Controllers\\AuthorController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-05T14:18:03.717Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "books.csproj",
+              "DocumentMoniker": "C:\\Users\\HM\\source\\repos\\books\\books\\books.csproj",
+              "RelativeDocumentMoniker": "books\\books.csproj",
+              "ToolTip": "C:\\Users\\HM\\source\\repos\\books\\books\\books.csproj",
+              "RelativeToolTip": "books\\books.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-01-05T11:45:12.085Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Add.cshtml",
+              "DocumentMoniker": "C:\\Users\\HM\\source\\repos\\books\\books\\Views\\Author\\Add.cshtml",
+              "RelativeDocumentMoniker": "books\\Views\\Author\\Add.cshtml",
+              "ToolTip": "C:\\Users\\HM\\source\\repos\\books\\books\\Views\\Author\\Add.cshtml",
+              "RelativeToolTip": "books\\Views\\Author\\Add.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-01-05T12:20:48.922Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Author.cs",
+              "DocumentMoniker": "C:\\Users\\HM\\source\\repos\\books\\books\\Models\\Domain\\Author.cs",
+              "RelativeDocumentMoniker": "books\\Models\\Domain\\Author.cs",
+              "ToolTip": "C:\\Users\\HM\\source\\repos\\books\\books\\Models\\Domain\\Author.cs",
+              "RelativeToolTip": "books\\Models\\Domain\\Author.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-05T12:29:52.689Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "20250105125025_CreationDB.cs",
+              "DocumentMoniker": "C:\\Users\\HM\\source\\repos\\books\\books\\Migrations\\20250105125025_CreationDB.cs",
+              "RelativeDocumentMoniker": "books\\Migrations\\20250105125025_CreationDB.cs",
+              "ToolTip": "C:\\Users\\HM\\source\\repos\\books\\books\\Migrations\\20250105125025_CreationDB.cs",
+              "RelativeToolTip": "books\\Migrations\\20250105125025_CreationDB.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-05T12:50:33.879Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AuthorService.cs",
+              "DocumentMoniker": "C:\\Users\\HM\\source\\repos\\books\\books\\Repositories\\Implementation\\AuthorService.cs",
+              "RelativeDocumentMoniker": "books\\Repositories\\Implementation\\AuthorService.cs",
+              "ToolTip": "C:\\Users\\HM\\source\\repos\\books\\books\\Repositories\\Implementation\\AuthorService.cs",
+              "RelativeToolTip": "books\\Repositories\\Implementation\\AuthorService.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAjwDIAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-05T12:37:43.305Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "GetAll.cshtml",
+              "DocumentMoniker": "C:\\Users\\HM\\source\\repos\\books\\books\\Views\\Book\\GetAll.cshtml",
+              "RelativeDocumentMoniker": "books\\Views\\Book\\GetAll.cshtml",
+              "ToolTip": "C:\\Users\\HM\\source\\repos\\books\\books\\Views\\Book\\GetAll.cshtml",
+              "RelativeToolTip": "books\\Views\\Book\\GetAll.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-01-05T12:34:22.096Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\HM\\source\\repos\\books\\books\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "books\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\HM\\source\\repos\\books\\books\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "books\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAABVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-01-05T12:35:30.183Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "_Layout.cshtml.css",
+              "DocumentMoniker": "C:\\Users\\HM\\source\\repos\\books\\books\\Views\\Shared\\_Layout.cshtml.css",
+              "RelativeDocumentMoniker": "books\\Views\\Shared\\_Layout.cshtml.css",
+              "ToolTip": "C:\\Users\\HM\\source\\repos\\books\\books\\Views\\Shared\\_Layout.cshtml.css",
+              "RelativeToolTip": "books\\Views\\Shared\\_Layout.cshtml.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-01-05T12:47:56.273Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\HM\\source\\repos\\books\\books\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "books\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\HM\\source\\repos\\books\\books\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "books\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAACYAAACoqIbZwREawCcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-01-05T12:44:56.057Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "PublisherController.cs",
+              "DocumentMoniker": "C:\\Users\\HM\\source\\repos\\books\\books\\Controllers\\PublisherController.cs",
+              "RelativeDocumentMoniker": "books\\Controllers\\PublisherController.cs",
+              "ToolTip": "C:\\Users\\HM\\source\\repos\\books\\books\\Controllers\\PublisherController.cs",
+              "RelativeToolTip": "books\\Controllers\\PublisherController.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAswEoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-05T14:20:08.256Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "BookController.cs",
+              "DocumentMoniker": "C:\\Users\\HM\\source\\repos\\books\\books\\Controllers\\BookController.cs",
+              "RelativeDocumentMoniker": "books\\Controllers\\BookController.cs",
+              "ToolTip": "C:\\Users\\HM\\source\\repos\\books\\books\\Controllers\\BookController.cs",
+              "RelativeToolTip": "books\\Controllers\\BookController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAF0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-05T13:11:01.004Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "GenreController.cs",
+              "DocumentMoniker": "C:\\Users\\HM\\source\\repos\\books\\books\\Controllers\\GenreController.cs",
+              "RelativeDocumentMoniker": "books\\Controllers\\GenreController.cs",
+              "ToolTip": "C:\\Users\\HM\\source\\repos\\books\\books\\Controllers\\GenreController.cs",
+              "RelativeToolTip": "books\\Controllers\\GenreController.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAUwEoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-05T14:19:50.176Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\HM\\source\\repos\\books\\books\\appsettings.json",
+              "RelativeDocumentMoniker": "books\\appsettings.json",
+              "ToolTip": "C:\\Users\\HM\\source\\repos\\books\\books\\appsettings.json",
+              "RelativeToolTip": "books\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAB2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-01-05T12:14:42.338Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\HM\\source\\repos\\books\\books\\Program.cs",
+              "RelativeDocumentMoniker": "books\\Program.cs",
+              "ToolTip": "C:\\Users\\HM\\source\\repos\\books\\books\\Program.cs",
+              "RelativeToolTip": "books\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-05T11:45:10.101Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "DatabaseContext.cs",
+              "DocumentMoniker": "C:\\Users\\HM\\source\\repos\\books\\books\\Models\\Domain\\DatabaseContext.cs",
+              "RelativeDocumentMoniker": "books\\Models\\Domain\\DatabaseContext.cs",
+              "ToolTip": "C:\\Users\\HM\\source\\repos\\books\\books\\Models\\Domain\\DatabaseContext.cs",
+              "RelativeToolTip": "books\\Models\\Domain\\DatabaseContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-05T12:30:06.79Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Publisher.cs",
+              "DocumentMoniker": "C:\\Users\\HM\\source\\repos\\books\\books\\Models\\Domain\\Publisher.cs",
+              "RelativeDocumentMoniker": "books\\Models\\Domain\\Publisher.cs",
+              "ToolTip": "C:\\Users\\HM\\source\\repos\\books\\books\\Models\\Domain\\Publisher.cs",
+              "RelativeToolTip": "books\\Models\\Domain\\Publisher.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-05T12:30:29.315Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "_ValidationScriptsPartial.cshtml",
+              "DocumentMoniker": "C:\\Users\\HM\\source\\repos\\books\\books\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeDocumentMoniker": "books\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ToolTip": "C:\\Users\\HM\\source\\repos\\books\\books\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeToolTip": "books\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-01-05T12:45:49.365Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "C:\\Users\\HM\\source\\repos\\books\\books\\Views\\Shared\\Error.cshtml",
+              "RelativeDocumentMoniker": "books\\Views\\Shared\\Error.cshtml",
+              "ToolTip": "C:\\Users\\HM\\source\\repos\\books\\books\\Views\\Shared\\Error.cshtml",
+              "RelativeToolTip": "books\\Views\\Shared\\Error.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-01-05T12:46:05.149Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\HM\\source\\repos\\books\\books\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "books\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\HM\\source\\repos\\books\\books\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "books\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-01-05T12:35:58.204Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\HM\\source\\repos\\books\\books\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "books\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\HM\\source\\repos\\books\\books\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "books\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-01-05T12:36:01.804Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "BookService.cs",
+              "DocumentMoniker": "C:\\Users\\HM\\source\\repos\\books\\books\\Repositories\\Implementation\\BookService.cs",
+              "RelativeDocumentMoniker": "books\\Repositories\\Implementation\\BookService.cs",
+              "ToolTip": "C:\\Users\\HM\\source\\repos\\books\\books\\Repositories\\Implementation\\BookService.cs",
+              "RelativeToolTip": "books\\Repositories\\Implementation\\BookService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-05T12:38:01.326Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "GenreService.cs",
+              "DocumentMoniker": "C:\\Users\\HM\\source\\repos\\books\\books\\Repositories\\Implementation\\GenreService.cs",
+              "RelativeDocumentMoniker": "books\\Repositories\\Implementation\\GenreService.cs",
+              "ToolTip": "C:\\Users\\HM\\source\\repos\\books\\books\\Repositories\\Implementation\\GenreService.cs",
+              "RelativeToolTip": "books\\Repositories\\Implementation\\GenreService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-05T12:38:11.93Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "IPublisherService.cs",
+              "DocumentMoniker": "C:\\Users\\HM\\source\\repos\\books\\books\\Repositories\\Abstract\\IPublisherService.cs",
+              "RelativeDocumentMoniker": "books\\Repositories\\Abstract\\IPublisherService.cs",
+              "ToolTip": "C:\\Users\\HM\\source\\repos\\books\\books\\Repositories\\Abstract\\IPublisherService.cs",
+              "RelativeToolTip": "books\\Repositories\\Abstract\\IPublisherService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-05T12:37:34.684Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "PublisherService.cs",
+              "DocumentMoniker": "C:\\Users\\HM\\source\\repos\\books\\books\\Repositories\\Implementation\\PublisherService.cs",
+              "RelativeDocumentMoniker": "books\\Repositories\\Implementation\\PublisherService.cs",
+              "ToolTip": "C:\\Users\\HM\\source\\repos\\books\\books\\Repositories\\Implementation\\PublisherService.cs",
+              "RelativeToolTip": "books\\Repositories\\Implementation\\PublisherService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-05T12:38:23.556Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "IGenreService.cs",
+              "DocumentMoniker": "C:\\Users\\HM\\source\\repos\\books\\books\\Repositories\\Abstract\\IGenreService.cs",
+              "RelativeDocumentMoniker": "books\\Repositories\\Abstract\\IGenreService.cs",
+              "ToolTip": "C:\\Users\\HM\\source\\repos\\books\\books\\Repositories\\Abstract\\IGenreService.cs",
+              "RelativeToolTip": "books\\Repositories\\Abstract\\IGenreService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-05T12:37:26.696Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "IBookService.cs",
+              "DocumentMoniker": "C:\\Users\\HM\\source\\repos\\books\\books\\Repositories\\Abstract\\IBookService.cs",
+              "RelativeDocumentMoniker": "books\\Repositories\\Abstract\\IBookService.cs",
+              "ToolTip": "C:\\Users\\HM\\source\\repos\\books\\books\\Repositories\\Abstract\\IBookService.cs",
+              "RelativeToolTip": "books\\Repositories\\Abstract\\IBookService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-05T12:36:51.815Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "IAuthorService.cs",
+              "DocumentMoniker": "C:\\Users\\HM\\source\\repos\\books\\books\\Repositories\\Abstract\\IAuthorService.cs",
+              "RelativeDocumentMoniker": "books\\Repositories\\Abstract\\IAuthorService.cs",
+              "ToolTip": "C:\\Users\\HM\\source\\repos\\books\\books\\Repositories\\Abstract\\IAuthorService.cs",
+              "RelativeToolTip": "books\\Repositories\\Abstract\\IAuthorService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-05T12:36:37.136Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Update.cshtml",
+              "DocumentMoniker": "C:\\Users\\HM\\source\\repos\\books\\books\\Views\\Publisher\\Update.cshtml",
+              "RelativeDocumentMoniker": "books\\Views\\Publisher\\Update.cshtml",
+              "ToolTip": "C:\\Users\\HM\\source\\repos\\books\\books\\Views\\Publisher\\Update.cshtml",
+              "RelativeToolTip": "books\\Views\\Publisher\\Update.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-01-05T12:35:50.995Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "GetAll.cshtml",
+              "DocumentMoniker": "C:\\Users\\HM\\source\\repos\\books\\books\\Views\\Publisher\\GetAll.cshtml",
+              "RelativeDocumentMoniker": "books\\Views\\Publisher\\GetAll.cshtml",
+              "ToolTip": "C:\\Users\\HM\\source\\repos\\books\\books\\Views\\Publisher\\GetAll.cshtml",
+              "RelativeToolTip": "books\\Views\\Publisher\\GetAll.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-01-05T12:35:44.708Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Add.cshtml",
+              "DocumentMoniker": "C:\\Users\\HM\\source\\repos\\books\\books\\Views\\Publisher\\Add.cshtml",
+              "RelativeDocumentMoniker": "books\\Views\\Publisher\\Add.cshtml",
+              "ToolTip": "C:\\Users\\HM\\source\\repos\\books\\books\\Views\\Publisher\\Add.cshtml",
+              "RelativeToolTip": "books\\Views\\Publisher\\Add.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-01-05T12:35:38.866Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "C:\\Users\\HM\\source\\repos\\books\\books\\Views\\Home\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "books\\Views\\Home\\Privacy.cshtml",
+              "ToolTip": "C:\\Users\\HM\\source\\repos\\books\\books\\Views\\Home\\Privacy.cshtml",
+              "RelativeToolTip": "books\\Views\\Home\\Privacy.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-01-05T12:35:33.732Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Update.cshtml",
+              "DocumentMoniker": "C:\\Users\\HM\\source\\repos\\books\\books\\Views\\Genre\\Update.cshtml",
+              "RelativeDocumentMoniker": "books\\Views\\Genre\\Update.cshtml",
+              "ToolTip": "C:\\Users\\HM\\source\\repos\\books\\books\\Views\\Genre\\Update.cshtml",
+              "RelativeToolTip": "books\\Views\\Genre\\Update.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-01-05T12:35:22.19Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "GetAll.cshtml",
+              "DocumentMoniker": "C:\\Users\\HM\\source\\repos\\books\\books\\Views\\Genre\\GetAll.cshtml",
+              "RelativeDocumentMoniker": "books\\Views\\Genre\\GetAll.cshtml",
+              "ToolTip": "C:\\Users\\HM\\source\\repos\\books\\books\\Views\\Genre\\GetAll.cshtml",
+              "RelativeToolTip": "books\\Views\\Genre\\GetAll.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-01-05T12:35:16.913Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Add.cshtml",
+              "DocumentMoniker": "C:\\Users\\HM\\source\\repos\\books\\books\\Views\\Genre\\Add.cshtml",
+              "RelativeDocumentMoniker": "books\\Views\\Genre\\Add.cshtml",
+              "ToolTip": "C:\\Users\\HM\\source\\repos\\books\\books\\Views\\Genre\\Add.cshtml",
+              "RelativeToolTip": "books\\Views\\Genre\\Add.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-01-05T12:35:08.434Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Update.cshtml",
+              "DocumentMoniker": "C:\\Users\\HM\\source\\repos\\books\\books\\Views\\Book\\Update.cshtml",
+              "RelativeDocumentMoniker": "books\\Views\\Book\\Update.cshtml",
+              "ToolTip": "C:\\Users\\HM\\source\\repos\\books\\books\\Views\\Book\\Update.cshtml",
+              "RelativeToolTip": "books\\Views\\Book\\Update.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-01-05T12:34:40.039Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Add.cshtml",
+              "DocumentMoniker": "C:\\Users\\HM\\source\\repos\\books\\books\\Views\\Book\\Add.cshtml",
+              "RelativeDocumentMoniker": "books\\Views\\Book\\Add.cshtml",
+              "ToolTip": "C:\\Users\\HM\\source\\repos\\books\\books\\Views\\Book\\Add.cshtml",
+              "RelativeToolTip": "books\\Views\\Book\\Add.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-01-05T12:34:13.801Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "Update.cshtml",
+              "DocumentMoniker": "C:\\Users\\HM\\source\\repos\\books\\books\\Views\\Author\\Update.cshtml",
+              "RelativeDocumentMoniker": "books\\Views\\Author\\Update.cshtml",
+              "ToolTip": "C:\\Users\\HM\\source\\repos\\books\\books\\Views\\Author\\Update.cshtml",
+              "RelativeToolTip": "books\\Views\\Author\\Update.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-01-05T12:33:59.779Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "GetAll.cshtml",
+              "DocumentMoniker": "C:\\Users\\HM\\source\\repos\\books\\books\\Views\\Author\\GetAll.cshtml",
+              "RelativeDocumentMoniker": "books\\Views\\Author\\GetAll.cshtml",
+              "ToolTip": "C:\\Users\\HM\\source\\repos\\books\\books\\Views\\Author\\GetAll.cshtml",
+              "RelativeToolTip": "books\\Views\\Author\\GetAll.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-01-05T12:33:50.475Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "Genre.cs",
+              "DocumentMoniker": "C:\\Users\\HM\\source\\repos\\books\\books\\Models\\Domain\\Genre.cs",
+              "RelativeDocumentMoniker": "books\\Models\\Domain\\Genre.cs",
+              "ToolTip": "C:\\Users\\HM\\source\\repos\\books\\books\\Models\\Domain\\Genre.cs",
+              "RelativeToolTip": "books\\Models\\Domain\\Genre.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-05T12:29:39.716Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "Book.cs",
+              "DocumentMoniker": "C:\\Users\\HM\\source\\repos\\books\\books\\Models\\Domain\\Book.cs",
+              "RelativeDocumentMoniker": "books\\Models\\Domain\\Book.cs",
+              "ToolTip": "C:\\Users\\HM\\source\\repos\\books\\books\\Models\\Domain\\Book.cs",
+              "RelativeToolTip": "books\\Models\\Domain\\Book.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAAACgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-05T12:29:26.708Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\HM\\source\\repos\\books\\books\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "books\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\HM\\source\\repos\\books\\books\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "books\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-05T12:05:17.489Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

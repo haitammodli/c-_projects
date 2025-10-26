@@ -1,0 +1,16 @@
+﻿  FINDCHAIN.cpp
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.37.32822\include\xutility(5837,21): error C2446: '==': no conversion from 'const char [2]' to 'int'
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.37.32822\include\xutility(5837,24): message : There is no context in which this conversion is possible
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.37.32822\include\xutility(5851,36): message : see reference to function template instantiation '_InIt *std::_Find_unchecked<char*,char[2]>(_InIt,const _InIt,const _Ty (&))' being compiled
+          with
+          [
+              _InIt=char *,
+              _Ty=char [2]
+          ]
+C:\Users\HM\source\repos\FIND.CHAIN\FIND.CHAIN\FINDCHAIN.cpp(14,18): message : see reference to function template instantiation '_InIt std::find<std::_String_iterator<std::_String_val<std::_Simple_types<_Elem>>>,char[2]>(_InIt,const _InIt,const _Ty (&))' being compiled
+          with
+          [
+              _InIt=std::_String_iterator<std::_String_val<std::_Simple_types<char>>>,
+              _Elem=char,
+              _Ty=char [2]
+          ]

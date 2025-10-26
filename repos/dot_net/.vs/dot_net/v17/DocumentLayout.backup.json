@@ -1,0 +1,143 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HM\\source\\repos\\dot_net\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B6A8F597-6ABF-4201-98A5-80FB819E2E00}|dot_net\\dot_net.csproj|c:\\users\\hm\\source\\repos\\dot_net\\dot_net\\views\\etu\\afficher.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B6A8F597-6ABF-4201-98A5-80FB819E2E00}|dot_net\\dot_net.csproj|solutionrelative:dot_net\\views\\etu\\afficher.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6A8F597-6ABF-4201-98A5-80FB819E2E00}|dot_net\\dot_net.csproj|c:\\users\\hm\\source\\repos\\dot_net\\dot_net\\controllers\\etucontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6A8F597-6ABF-4201-98A5-80FB819E2E00}|dot_net\\dot_net.csproj|solutionrelative:dot_net\\controllers\\etucontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6A8F597-6ABF-4201-98A5-80FB819E2E00}|dot_net\\dot_net.csproj|c:\\users\\hm\\source\\repos\\dot_net\\dot_net\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B6A8F597-6ABF-4201-98A5-80FB819E2E00}|dot_net\\dot_net.csproj|solutionrelative:dot_net\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6A8F597-6ABF-4201-98A5-80FB819E2E00}|dot_net\\dot_net.csproj|c:\\users\\hm\\source\\repos\\dot_net\\dot_net\\models\\etudiant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6A8F597-6ABF-4201-98A5-80FB819E2E00}|dot_net\\dot_net.csproj|solutionrelative:dot_net\\models\\etudiant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6A8F597-6ABF-4201-98A5-80FB819E2E00}|dot_net\\dot_net.csproj|c:\\users\\hm\\source\\repos\\dot_net\\dot_net\\views\\home\\etudiant.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B6A8F597-6ABF-4201-98A5-80FB819E2E00}|dot_net\\dot_net.csproj|solutionrelative:dot_net\\views\\home\\etudiant.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6A8F597-6ABF-4201-98A5-80FB819E2E00}|dot_net\\dot_net.csproj|c:\\users\\hm\\source\\repos\\dot_net\\dot_net\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6A8F597-6ABF-4201-98A5-80FB819E2E00}|dot_net\\dot_net.csproj|solutionrelative:dot_net\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6A8F597-6ABF-4201-98A5-80FB819E2E00}|dot_net\\dot_net.csproj|c:\\users\\hm\\source\\repos\\dot_net\\dot_net\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6A8F597-6ABF-4201-98A5-80FB819E2E00}|dot_net\\dot_net.csproj|solutionrelative:dot_net\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "afficher.cshtml",
+              "DocumentMoniker": "C:\\Users\\HM\\source\\repos\\dot_net\\dot_net\\Views\\Etu\\afficher.cshtml",
+              "RelativeDocumentMoniker": "dot_net\\Views\\Etu\\afficher.cshtml",
+              "ToolTip": "C:\\Users\\HM\\source\\repos\\dot_net\\dot_net\\Views\\Etu\\afficher.cshtml",
+              "RelativeToolTip": "dot_net\\Views\\Etu\\afficher.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAwBcAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-11-19T13:39:26.872Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EtuController.cs",
+              "DocumentMoniker": "C:\\Users\\HM\\source\\repos\\dot_net\\dot_net\\Controllers\\EtuController.cs",
+              "RelativeDocumentMoniker": "dot_net\\Controllers\\EtuController.cs",
+              "ToolTip": "C:\\Users\\HM\\source\\repos\\dot_net\\dot_net\\Controllers\\EtuController.cs",
+              "RelativeToolTip": "dot_net\\Controllers\\EtuController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAsAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-19T13:32:04.67Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Etudiant.cs",
+              "DocumentMoniker": "C:\\Users\\HM\\source\\repos\\dot_net\\dot_net\\Models\\Etudiant.cs",
+              "RelativeDocumentMoniker": "dot_net\\Models\\Etudiant.cs",
+              "ToolTip": "C:\\Users\\HM\\source\\repos\\dot_net\\dot_net\\Models\\Etudiant.cs",
+              "RelativeToolTip": "dot_net\\Models\\Etudiant.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-19T13:28:01.65Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\HM\\source\\repos\\dot_net\\dot_net\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "dot_net\\Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\HM\\source\\repos\\dot_net\\dot_net\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "dot_net\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-19T13:27:16.072Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\HM\\source\\repos\\dot_net\\dot_net\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "dot_net\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\HM\\source\\repos\\dot_net\\dot_net\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "dot_net\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAABwAAABvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-10-29T13:31:24.78Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Etudiant.cshtml",
+              "DocumentMoniker": "C:\\Users\\HM\\source\\repos\\dot_net\\dot_net\\Views\\Home\\Etudiant.cshtml",
+              "RelativeDocumentMoniker": "dot_net\\Views\\Home\\Etudiant.cshtml",
+              "ToolTip": "C:\\Users\\HM\\source\\repos\\dot_net\\dot_net\\Views\\Home\\Etudiant.cshtml",
+              "RelativeToolTip": "dot_net\\Views\\Home\\Etudiant.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAABYAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-10-29T13:27:18.246Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\HM\\source\\repos\\dot_net\\dot_net\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "dot_net\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\HM\\source\\repos\\dot_net\\dot_net\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "dot_net\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAUwBYAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-29T13:24:04.44Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

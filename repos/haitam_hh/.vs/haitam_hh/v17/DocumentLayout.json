@@ -1,0 +1,126 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HM\\source\\repos\\haitam_hh\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{33FBD028-DE85-4C22-8D95-697692B82781}|haitam_hh\\haitam_hh.csproj|c:\\users\\hm\\source\\repos\\haitam_hh\\haitam_hh\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{33FBD028-DE85-4C22-8D95-697692B82781}|haitam_hh\\haitam_hh.csproj|solutionrelative:haitam_hh\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33FBD028-DE85-4C22-8D95-697692B82781}|haitam_hh\\haitam_hh.csproj|c:\\users\\hm\\source\\repos\\haitam_hh\\haitam_hh\\housescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33FBD028-DE85-4C22-8D95-697692B82781}|haitam_hh\\haitam_hh.csproj|solutionrelative:haitam_hh\\housescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33FBD028-DE85-4C22-8D95-697692B82781}|haitam_hh\\haitam_hh.csproj|c:\\users\\hm\\source\\repos\\haitam_hh\\haitam_hh\\models\\house.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33FBD028-DE85-4C22-8D95-697692B82781}|haitam_hh\\haitam_hh.csproj|solutionrelative:haitam_hh\\models\\house.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33FBD028-DE85-4C22-8D95-697692B82781}|haitam_hh\\haitam_hh.csproj|c:\\users\\hm\\source\\repos\\haitam_hh\\haitam_hh\\models\\etudiant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33FBD028-DE85-4C22-8D95-697692B82781}|haitam_hh\\haitam_hh.csproj|solutionrelative:haitam_hh\\models\\etudiant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33FBD028-DE85-4C22-8D95-697692B82781}|haitam_hh\\haitam_hh.csproj|c:\\users\\hm\\source\\repos\\haitam_hh\\haitam_hh\\migrations\\20241224133840_yaya.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33FBD028-DE85-4C22-8D95-697692B82781}|haitam_hh\\haitam_hh.csproj|solutionrelative:haitam_hh\\migrations\\20241224133840_yaya.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33FBD028-DE85-4C22-8D95-697692B82781}|haitam_hh\\haitam_hh.csproj|c:\\users\\hm\\source\\repos\\haitam_hh\\haitam_hh\\controllers\\etudiantscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33FBD028-DE85-4C22-8D95-697692B82781}|haitam_hh\\haitam_hh.csproj|solutionrelative:haitam_hh\\controllers\\etudiantscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\HM\\source\\repos\\haitam_hh\\haitam_hh\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "haitam_hh\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\HM\\source\\repos\\haitam_hh\\haitam_hh\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "haitam_hh\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAQwB8AAAB3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-12-24T14:44:25.634Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HousesController.cs",
+              "DocumentMoniker": "C:\\Users\\HM\\source\\repos\\haitam_hh\\haitam_hh\\HousesController.cs",
+              "RelativeDocumentMoniker": "haitam_hh\\HousesController.cs",
+              "ToolTip": "C:\\Users\\HM\\source\\repos\\haitam_hh\\haitam_hh\\HousesController.cs",
+              "RelativeToolTip": "haitam_hh\\HousesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-24T14:43:31.926Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "House.cs",
+              "DocumentMoniker": "C:\\Users\\HM\\source\\repos\\haitam_hh\\haitam_hh\\Models\\House.cs",
+              "RelativeDocumentMoniker": "haitam_hh\\Models\\House.cs",
+              "ToolTip": "C:\\Users\\HM\\source\\repos\\haitam_hh\\haitam_hh\\Models\\House.cs",
+              "RelativeToolTip": "haitam_hh\\Models\\House.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAoAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-24T14:33:03.273Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "20241224133840_yaya.cs",
+              "DocumentMoniker": "C:\\Users\\HM\\source\\repos\\haitam_hh\\haitam_hh\\Migrations\\20241224133840_yaya.cs",
+              "RelativeDocumentMoniker": "haitam_hh\\Migrations\\20241224133840_yaya.cs",
+              "ToolTip": "C:\\Users\\HM\\source\\repos\\haitam_hh\\haitam_hh\\Migrations\\20241224133840_yaya.cs",
+              "RelativeToolTip": "haitam_hh\\Migrations\\20241224133840_yaya.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-24T13:38:41.134Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "EtudiantsController.cs",
+              "DocumentMoniker": "C:\\Users\\HM\\source\\repos\\haitam_hh\\haitam_hh\\Controllers\\EtudiantsController.cs",
+              "RelativeDocumentMoniker": "haitam_hh\\Controllers\\EtudiantsController.cs",
+              "ToolTip": "C:\\Users\\HM\\source\\repos\\haitam_hh\\haitam_hh\\Controllers\\EtudiantsController.cs",
+              "RelativeToolTip": "haitam_hh\\Controllers\\EtudiantsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-24T13:36:13.971Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Etudiant.cs",
+              "DocumentMoniker": "C:\\Users\\HM\\source\\repos\\haitam_hh\\haitam_hh\\Models\\Etudiant.cs",
+              "RelativeDocumentMoniker": "haitam_hh\\Models\\Etudiant.cs",
+              "ToolTip": "C:\\Users\\HM\\source\\repos\\haitam_hh\\haitam_hh\\Models\\Etudiant.cs",
+              "RelativeToolTip": "haitam_hh\\Models\\Etudiant.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-24T13:32:17.204Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

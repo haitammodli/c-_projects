@@ -1,0 +1,18 @@
+﻿Build started...
+1>------ Build started: Project: Project2, Configuration: Debug x64 ------
+1>extp.cpp
+1>C:\Users\HM\source\repos\Project2\Project2\extp.cpp(18,12): error C2665: 'livres::livres': no overloaded function could convert all the argument types
+1>C:\Users\HM\source\repos\Project2\Project2\extp.cpp(8,1): message : could be 'livres::livres(livres &&)'
+1>C:\Users\HM\source\repos\Project2\Project2\extp.cpp(18,12): message : 'livres::livres(livres &&)': cannot convert argument 1 from 'int' to 'livres &&'
+1>C:\Users\HM\source\repos\Project2\Project2\extp.cpp(18,13): message : Reason: cannot convert from 'int' to 'livres'
+1>C:\Users\HM\source\repos\Project2\Project2\extp.cpp(8,1): message : or       'livres::livres(const livres &)'
+1>C:\Users\HM\source\repos\Project2\Project2\extp.cpp(18,12): message : 'livres::livres(const livres &)': cannot convert argument 1 from 'int' to 'const livres &'
+1>C:\Users\HM\source\repos\Project2\Project2\extp.cpp(18,13): message : Reason: cannot convert from 'int' to 'const livres'
+1>C:\Users\HM\source\repos\Project2\Project2\extp.cpp(18,12): message : while trying to match the argument list '(int)'
+1>C:\Users\HM\source\repos\Project2\Project2\extp.cpp(19,2): error C2664: 'livres ajouterlivre(livres [],int &)': cannot convert argument 1 from 'livres' to 'livres []'
+1>C:\Users\HM\source\repos\Project2\Project2\extp.cpp(19,15): message : No user-defined-conversion operator available that can perform this conversion, or the operator cannot be called
+1>C:\Users\HM\source\repos\Project2\Project2\extp.cpp(9,8): message : see declaration of 'ajouterlivre'
+1>C:\Users\HM\source\repos\Project2\Project2\extp.cpp(19,2): message : while trying to match the argument list '(livres, int)'
+1>Done building project "Project2.vcxproj" -- FAILED.
+========== Build: 0 succeeded, 1 failed, 0 up-to-date, 0 skipped ==========
+========== Build started at 1:54 PM and took 00.780 seconds ==========

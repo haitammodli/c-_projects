@@ -1,0 +1,3 @@
+﻿  jadid.cpp
+C:\Users\HM\source\repos\ljadid\ljadid\jadid.cpp(226,19): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  ljadid.vcxproj -> C:\Users\HM\source\repos\ljadid\x64\Debug\ljadid.exe

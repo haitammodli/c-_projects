@@ -1,0 +1,3 @@
+﻿  ex10.cpp
+C:\Users\HM\source\repos\compilation_td2_ex10\compilation_td2_ex10\ex10.cpp(15,27): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+  compilation_td2_ex10.vcxproj -> C:\Users\HM\source\repos\compilation_td2_ex10\x64\Debug\compilation_td2_ex10.exe

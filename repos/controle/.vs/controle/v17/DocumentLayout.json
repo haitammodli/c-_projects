@@ -1,0 +1,388 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HM\\source\\repos\\controle\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8B261922-0982-4F46-990F-3A97F0DECA34}|controle\\controle.csproj|c:\\users\\hm\\source\\repos\\controle\\controle\\controllers\\formateurcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B261922-0982-4F46-990F-3A97F0DECA34}|controle\\controle.csproj|solutionrelative:controle\\controllers\\formateurcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B261922-0982-4F46-990F-3A97F0DECA34}|controle\\controle.csproj|c:\\users\\hm\\source\\repos\\controle\\controle\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B261922-0982-4F46-990F-3A97F0DECA34}|controle\\controle.csproj|solutionrelative:controle\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B261922-0982-4F46-990F-3A97F0DECA34}|controle\\controle.csproj|c:\\users\\hm\\source\\repos\\controle\\controle\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{8B261922-0982-4F46-990F-3A97F0DECA34}|controle\\controle.csproj|solutionrelative:controle\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B261922-0982-4F46-990F-3A97F0DECA34}|controle\\controle.csproj|c:\\users\\hm\\source\\repos\\controle\\controle\\models\\databasecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B261922-0982-4F46-990F-3A97F0DECA34}|controle\\controle.csproj|solutionrelative:controle\\models\\databasecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B261922-0982-4F46-990F-3A97F0DECA34}|controle\\controle.csproj|c:\\users\\hm\\source\\repos\\controle\\controle\\models\\etudiant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B261922-0982-4F46-990F-3A97F0DECA34}|controle\\controle.csproj|solutionrelative:controle\\models\\etudiant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B261922-0982-4F46-990F-3A97F0DECA34}|controle\\controle.csproj|c:\\users\\hm\\source\\repos\\controle\\controle\\controllers\\etudiantcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B261922-0982-4F46-990F-3A97F0DECA34}|controle\\controle.csproj|solutionrelative:controle\\controllers\\etudiantcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B261922-0982-4F46-990F-3A97F0DECA34}|controle\\controle.csproj|c:\\users\\hm\\source\\repos\\controle\\controle\\views\\etudiant\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8B261922-0982-4F46-990F-3A97F0DECA34}|controle\\controle.csproj|solutionrelative:controle\\views\\etudiant\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B261922-0982-4F46-990F-3A97F0DECA34}|controle\\controle.csproj|c:\\users\\hm\\source\\repos\\controle\\controle\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8B261922-0982-4F46-990F-3A97F0DECA34}|controle\\controle.csproj|solutionrelative:controle\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B261922-0982-4F46-990F-3A97F0DECA34}|controle\\controle.csproj|c:\\users\\hm\\source\\repos\\controle\\controle\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B261922-0982-4F46-990F-3A97F0DECA34}|controle\\controle.csproj|solutionrelative:controle\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B261922-0982-4F46-990F-3A97F0DECA34}|controle\\controle.csproj|c:\\users\\hm\\source\\repos\\controle\\controle\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B261922-0982-4F46-990F-3A97F0DECA34}|controle\\controle.csproj|solutionrelative:controle\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B261922-0982-4F46-990F-3A97F0DECA34}|controle\\controle.csproj|c:\\users\\hm\\source\\repos\\controle\\controle\\views\\etudiant\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8B261922-0982-4F46-990F-3A97F0DECA34}|controle\\controle.csproj|solutionrelative:controle\\views\\etudiant\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B261922-0982-4F46-990F-3A97F0DECA34}|controle\\controle.csproj|c:\\users\\hm\\source\\repos\\controle\\controle\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8B261922-0982-4F46-990F-3A97F0DECA34}|controle\\controle.csproj|solutionrelative:controle\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B261922-0982-4F46-990F-3A97F0DECA34}|controle\\controle.csproj|c:\\users\\hm\\source\\repos\\controle\\controle\\models\\formateur.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B261922-0982-4F46-990F-3A97F0DECA34}|controle\\controle.csproj|solutionrelative:controle\\models\\formateur.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B261922-0982-4F46-990F-3A97F0DECA34}|controle\\controle.csproj|c:\\users\\hm\\source\\repos\\controle\\controle\\views\\formateur\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8B261922-0982-4F46-990F-3A97F0DECA34}|controle\\controle.csproj|solutionrelative:controle\\views\\formateur\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B261922-0982-4F46-990F-3A97F0DECA34}|controle\\controle.csproj|c:\\users\\hm\\source\\repos\\controle\\controle\\views\\etudiant\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8B261922-0982-4F46-990F-3A97F0DECA34}|controle\\controle.csproj|solutionrelative:controle\\views\\etudiant\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B261922-0982-4F46-990F-3A97F0DECA34}|controle\\controle.csproj|c:\\users\\hm\\source\\repos\\controle\\controle\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8B261922-0982-4F46-990F-3A97F0DECA34}|controle\\controle.csproj|solutionrelative:controle\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B261922-0982-4F46-990F-3A97F0DECA34}|controle\\controle.csproj|c:\\users\\hm\\source\\repos\\controle\\controle\\views\\etudiant\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8B261922-0982-4F46-990F-3A97F0DECA34}|controle\\controle.csproj|solutionrelative:controle\\views\\etudiant\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B261922-0982-4F46-990F-3A97F0DECA34}|controle\\controle.csproj|c:\\users\\hm\\source\\repos\\controle\\controle\\views\\etudiant\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8B261922-0982-4F46-990F-3A97F0DECA34}|controle\\controle.csproj|solutionrelative:controle\\views\\etudiant\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B261922-0982-4F46-990F-3A97F0DECA34}|controle\\controle.csproj|c:\\users\\hm\\source\\repos\\controle\\controle\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8B261922-0982-4F46-990F-3A97F0DECA34}|controle\\controle.csproj|solutionrelative:controle\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B261922-0982-4F46-990F-3A97F0DECA34}|controle\\controle.csproj|c:\\users\\hm\\source\\repos\\controle\\controle\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8B261922-0982-4F46-990F-3A97F0DECA34}|controle\\controle.csproj|solutionrelative:controle\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B261922-0982-4F46-990F-3A97F0DECA34}|controle\\controle.csproj|c:\\users\\hm\\source\\repos\\controle\\controle\\migrations\\20241217135003_creationdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B261922-0982-4F46-990F-3A97F0DECA34}|controle\\controle.csproj|solutionrelative:controle\\migrations\\20241217135003_creationdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B261922-0982-4F46-990F-3A97F0DECA34}|controle\\controle.csproj|c:\\users\\hm\\source\\repos\\controle\\controle\\controle.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{8B261922-0982-4F46-990F-3A97F0DECA34}|controle\\controle.csproj|solutionrelative:controle\\controle.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\HM\\source\\repos\\controle\\controle\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "controle\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\HM\\source\\repos\\controle\\controle\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "controle\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-02-10T20:23:00.97Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "EtudiantController.cs",
+              "DocumentMoniker": "C:\\Users\\HM\\source\\repos\\controle\\controle\\Controllers\\EtudiantController.cs",
+              "RelativeDocumentMoniker": "controle\\Controllers\\EtudiantController.cs",
+              "ToolTip": "C:\\Users\\HM\\source\\repos\\controle\\controle\\Controllers\\EtudiantController.cs",
+              "RelativeToolTip": "controle\\Controllers\\EtudiantController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-17T13:51:19.68Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\HM\\source\\repos\\controle\\controle\\Views\\Etudiant\\Create.cshtml",
+              "RelativeDocumentMoniker": "controle\\Views\\Etudiant\\Create.cshtml",
+              "ToolTip": "C:\\Users\\HM\\source\\repos\\controle\\controle\\Views\\Etudiant\\Create.cshtml",
+              "RelativeToolTip": "controle\\Views\\Etudiant\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-12-17T14:13:25.611Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DataBaseContext.cs",
+              "DocumentMoniker": "C:\\Users\\HM\\source\\repos\\controle\\controle\\Models\\DataBaseContext.cs",
+              "RelativeDocumentMoniker": "controle\\Models\\DataBaseContext.cs",
+              "ToolTip": "C:\\Users\\HM\\source\\repos\\controle\\controle\\Models\\DataBaseContext.cs",
+              "RelativeToolTip": "controle\\Models\\DataBaseContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-17T13:35:54.378Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Etudiant.cs",
+              "DocumentMoniker": "C:\\Users\\HM\\source\\repos\\controle\\controle\\Models\\Etudiant.cs",
+              "RelativeDocumentMoniker": "controle\\Models\\Etudiant.cs",
+              "ToolTip": "C:\\Users\\HM\\source\\repos\\controle\\controle\\Models\\Etudiant.cs",
+              "RelativeToolTip": "controle\\Models\\Etudiant.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-17T13:18:15.593Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\HM\\source\\repos\\controle\\controle\\appsettings.json",
+              "RelativeDocumentMoniker": "controle\\appsettings.json",
+              "ToolTip": "C:\\Users\\HM\\source\\repos\\controle\\controle\\appsettings.json",
+              "RelativeToolTip": "controle\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAABXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2024-12-17T13:42:52.032Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\HM\\source\\repos\\controle\\controle\\Program.cs",
+              "RelativeDocumentMoniker": "controle\\Program.cs",
+              "ToolTip": "C:\\Users\\HM\\source\\repos\\controle\\controle\\Program.cs",
+              "RelativeToolTip": "controle\\Program.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABsAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-17T13:43:48.056Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FormateurController.cs",
+              "DocumentMoniker": "C:\\Users\\HM\\source\\repos\\controle\\controle\\Controllers\\FormateurController.cs",
+              "RelativeDocumentMoniker": "controle\\Controllers\\FormateurController.cs",
+              "ToolTip": "C:\\Users\\HM\\source\\repos\\controle\\controle\\Controllers\\FormateurController.cs",
+              "RelativeToolTip": "controle\\Controllers\\FormateurController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABEAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-17T13:51:40.093Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\HM\\source\\repos\\controle\\controle\\Views\\Etudiant\\Index.cshtml",
+              "RelativeDocumentMoniker": "controle\\Views\\Etudiant\\Index.cshtml",
+              "ToolTip": "C:\\Users\\HM\\source\\repos\\controle\\controle\\Views\\Etudiant\\Index.cshtml",
+              "RelativeToolTip": "controle\\Views\\Etudiant\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-12-17T14:08:38.437Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\HM\\source\\repos\\controle\\controle\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "controle\\Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\HM\\source\\repos\\controle\\controle\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "controle\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-09T14:21:40.413Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\HM\\source\\repos\\controle\\controle\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "controle\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\HM\\source\\repos\\controle\\controle\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "controle\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-09T14:21:43.538Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Formateur.cs",
+              "DocumentMoniker": "C:\\Users\\HM\\source\\repos\\controle\\controle\\Models\\Formateur.cs",
+              "RelativeDocumentMoniker": "controle\\Models\\Formateur.cs",
+              "ToolTip": "C:\\Users\\HM\\source\\repos\\controle\\controle\\Models\\Formateur.cs",
+              "RelativeToolTip": "controle\\Models\\Formateur.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAIwBIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-17T13:17:53.674Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\HM\\source\\repos\\controle\\controle\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "controle\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\HM\\source\\repos\\controle\\controle\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "controle\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-12-17T14:40:58.616Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\HM\\source\\repos\\controle\\controle\\Views\\Formateur\\Index.cshtml",
+              "RelativeDocumentMoniker": "controle\\Views\\Formateur\\Index.cshtml",
+              "ToolTip": "C:\\Users\\HM\\source\\repos\\controle\\controle\\Views\\Formateur\\Index.cshtml",
+              "RelativeToolTip": "controle\\Views\\Formateur\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-12-17T15:02:03.149Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\HM\\source\\repos\\controle\\controle\\Views\\Etudiant\\Edit.cshtml",
+              "RelativeDocumentMoniker": "controle\\Views\\Etudiant\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\HM\\source\\repos\\controle\\controle\\Views\\Etudiant\\Edit.cshtml",
+              "RelativeToolTip": "controle\\Views\\Etudiant\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-12-17T14:31:38.324Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\HM\\source\\repos\\controle\\controle\\Views\\Etudiant\\Details.cshtml",
+              "RelativeDocumentMoniker": "controle\\Views\\Etudiant\\Details.cshtml",
+              "ToolTip": "C:\\Users\\HM\\source\\repos\\controle\\controle\\Views\\Etudiant\\Details.cshtml",
+              "RelativeToolTip": "controle\\Views\\Etudiant\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-12-17T14:30:00.578Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\HM\\source\\repos\\controle\\controle\\Views\\Etudiant\\Delete.cshtml",
+              "RelativeDocumentMoniker": "controle\\Views\\Etudiant\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\HM\\source\\repos\\controle\\controle\\Views\\Etudiant\\Delete.cshtml",
+              "RelativeToolTip": "controle\\Views\\Etudiant\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-12-17T14:32:18.021Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "C:\\Users\\HM\\source\\repos\\controle\\controle\\Views\\Home\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "controle\\Views\\Home\\Privacy.cshtml",
+              "ToolTip": "C:\\Users\\HM\\source\\repos\\controle\\controle\\Views\\Home\\Privacy.cshtml",
+              "RelativeToolTip": "controle\\Views\\Home\\Privacy.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-12-17T14:41:53.94Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\HM\\source\\repos\\controle\\controle\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "controle\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\HM\\source\\repos\\controle\\controle\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "controle\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-12-17T13:56:34.277Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\HM\\source\\repos\\controle\\controle\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "controle\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\HM\\source\\repos\\controle\\controle\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "controle\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-12-17T13:56:33.155Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "20241217135003_CreationDB.cs",
+              "DocumentMoniker": "C:\\Users\\HM\\source\\repos\\controle\\controle\\Migrations\\20241217135003_CreationDB.cs",
+              "RelativeDocumentMoniker": "controle\\Migrations\\20241217135003_CreationDB.cs",
+              "ToolTip": "C:\\Users\\HM\\source\\repos\\controle\\controle\\Migrations\\20241217135003_CreationDB.cs",
+              "RelativeToolTip": "controle\\Migrations\\20241217135003_CreationDB.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-17T13:50:05.054Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "controle.csproj",
+              "DocumentMoniker": "C:\\Users\\HM\\source\\repos\\controle\\controle\\controle.csproj",
+              "RelativeDocumentMoniker": "controle\\controle.csproj",
+              "ToolTip": "C:\\Users\\HM\\source\\repos\\controle\\controle\\controle.csproj",
+              "RelativeToolTip": "controle\\controle.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2024-12-17T13:25:40.772Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

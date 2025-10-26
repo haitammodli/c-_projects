@@ -1,0 +1,27 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+}
+<!DOCTYPE html>
+    <html>
+    <head>
+        <title>ESMI G5 </title>
+    </head>
+    <body>
+    <h1> liste des etudiants g5 </h1>
+    <ol>
+        <li>youssef </li>
+        <li>zaakri </li>
+        <li>haitam</li>
+      </ol>
+      <h1>@ViewBag.hhh</h1>
+      <h1>@ViewData["hh"]</h1>
+      <h1>@TempData["h"]</h1>
+      <h1>@ViewBag.hhhh</h1>
+     @foreach (var l in ViewBag.nn) 
+     {
+        <li>@l</li>
+    }
+</body>
+    </html>

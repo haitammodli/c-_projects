@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HM\\source\\repos\\ljadid\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6E9B634D-9FD7-45F3-9F7E-4FAEB4D804BF}|ljadid\\ljadid.vcxproj|C:\\Users\\HM\\source\\repos\\ljadid\\ljadid\\jadid.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{6E9B634D-9FD7-45F3-9F7E-4FAEB4D804BF}|ljadid\\ljadid.vcxproj|solutionrelative:ljadid\\jadid.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "jadid.cpp",
+              "DocumentMoniker": "C:\\Users\\HM\\source\\repos\\ljadid\\ljadid\\jadid.cpp",
+              "RelativeDocumentMoniker": "ljadid\\jadid.cpp",
+              "ToolTip": "C:\\Users\\HM\\source\\repos\\ljadid\\ljadid\\jadid.cpp",
+              "RelativeToolTip": "ljadid\\jadid.cpp",
+              "ViewState": "AQIAAGoAAAAAAAAAAAAAAGYAAAAeAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-05-03T11:19:55.04Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

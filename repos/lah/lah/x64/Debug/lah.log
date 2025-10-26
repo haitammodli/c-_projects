@@ -1,0 +1,14 @@
+﻿  gggg.cpp
+C:\Users\HM\source\repos\lah\lah\gggg.cpp(118,8): error C2027: use of undefined type 'Etudiant'
+  C:\Users\HM\source\repos\lah\lah\gggg.cpp(19,7):
+  see declaration of 'Etudiant'
+  
+C:\Users\HM\source\repos\lah\lah\gggg.cpp(138,9): error C2027: use of undefined type 'Etudiant'
+  C:\Users\HM\source\repos\lah\lah\gggg.cpp(19,7):
+  see declaration of 'Etudiant'
+  
+C:\Users\HM\source\repos\lah\lah\gggg.cpp(140,5): warning C4150: deletion of pointer to incomplete type 'Etudiant'; no destructor called
+  C:\Users\HM\source\repos\lah\lah\gggg.cpp(19,7):
+  see declaration of 'Etudiant'
+  
+C:\Users\HM\source\repos\lah\lah\gggg.cpp(259,19): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data

@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HM\\source\\repos\\ex2 dot net\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{00CCA4CC-9DAA-4DAC-943E-385F84C6E888}|ex2 dot net\\ex2 dot net.csproj|c:\\users\\hm\\source\\repos\\ex2 dot net\\ex2 dot net\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{00CCA4CC-9DAA-4DAC-943E-385F84C6E888}|ex2 dot net\\ex2 dot net.csproj|solutionrelative:ex2 dot net\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00CCA4CC-9DAA-4DAC-943E-385F84C6E888}|ex2 dot net\\ex2 dot net.csproj|c:\\users\\hm\\source\\repos\\ex2 dot net\\ex2 dot net\\professeur.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{00CCA4CC-9DAA-4DAC-943E-385F84C6E888}|ex2 dot net\\ex2 dot net.csproj|solutionrelative:ex2 dot net\\professeur.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00CCA4CC-9DAA-4DAC-943E-385F84C6E888}|ex2 dot net\\ex2 dot net.csproj|c:\\users\\hm\\source\\repos\\ex2 dot net\\ex2 dot net\\etudiant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{00CCA4CC-9DAA-4DAC-943E-385F84C6E888}|ex2 dot net\\ex2 dot net.csproj|solutionrelative:ex2 dot net\\etudiant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00CCA4CC-9DAA-4DAC-943E-385F84C6E888}|ex2 dot net\\ex2 dot net.csproj|c:\\users\\hm\\source\\repos\\ex2 dot net\\ex2 dot net\\employe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{00CCA4CC-9DAA-4DAC-943E-385F84C6E888}|ex2 dot net\\ex2 dot net.csproj|solutionrelative:ex2 dot net\\employe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00CCA4CC-9DAA-4DAC-943E-385F84C6E888}|ex2 dot net\\ex2 dot net.csproj|c:\\users\\hm\\source\\repos\\ex2 dot net\\ex2 dot net\\personne.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{00CCA4CC-9DAA-4DAC-943E-385F84C6E888}|ex2 dot net\\ex2 dot net.csproj|solutionrelative:ex2 dot net\\personne.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "professeur.cs",
+              "DocumentMoniker": "C:\\Users\\HM\\source\\repos\\ex2 dot net\\ex2 dot net\\professeur.cs",
+              "RelativeDocumentMoniker": "ex2 dot net\\professeur.cs",
+              "ToolTip": "C:\\Users\\HM\\source\\repos\\ex2 dot net\\ex2 dot net\\professeur.cs",
+              "RelativeToolTip": "ex2 dot net\\professeur.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABUAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-15T13:56:43.054Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "employe.cs",
+              "DocumentMoniker": "C:\\Users\\HM\\source\\repos\\ex2 dot net\\ex2 dot net\\employe.cs",
+              "RelativeDocumentMoniker": "ex2 dot net\\employe.cs",
+              "ToolTip": "C:\\Users\\HM\\source\\repos\\ex2 dot net\\ex2 dot net\\employe.cs",
+              "RelativeToolTip": "ex2 dot net\\employe.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAYAAAAVAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-15T13:52:39.717Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "etudiant.cs",
+              "DocumentMoniker": "C:\\Users\\HM\\source\\repos\\ex2 dot net\\ex2 dot net\\etudiant.cs",
+              "RelativeDocumentMoniker": "ex2 dot net\\etudiant.cs",
+              "ToolTip": "C:\\Users\\HM\\source\\repos\\ex2 dot net\\ex2 dot net\\etudiant.cs",
+              "RelativeToolTip": "ex2 dot net\\etudiant.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAABGAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-15T13:45:22.665Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "personne.cs",
+              "DocumentMoniker": "C:\\Users\\HM\\source\\repos\\ex2 dot net\\ex2 dot net\\personne.cs",
+              "RelativeDocumentMoniker": "ex2 dot net\\personne.cs",
+              "ToolTip": "C:\\Users\\HM\\source\\repos\\ex2 dot net\\ex2 dot net\\personne.cs",
+              "RelativeToolTip": "ex2 dot net\\personne.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAAABQAAABSAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-15T13:37:20.654Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\HM\\source\\repos\\ex2 dot net\\ex2 dot net\\Program.cs",
+              "RelativeDocumentMoniker": "ex2 dot net\\Program.cs",
+              "ToolTip": "C:\\Users\\HM\\source\\repos\\ex2 dot net\\ex2 dot net\\Program.cs*",
+              "RelativeToolTip": "ex2 dot net\\Program.cs*",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAADAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-15T13:35:37.937Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
